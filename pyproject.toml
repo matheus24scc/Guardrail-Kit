@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "Guardrail-Kit"
+version = "0.1.0"
+description = "Guardrails para IA: valide texto contra filtros (blocklist, tamanho e PII)."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+Guardrail-Kit = "guardrail_kit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["guardrail_kit*"]
